@@ -1,6 +1,6 @@
 # hey, i'm rohan
 
-CS at UVA (May 2027), machine learning engineer intern at Expedia Group this summer.
+CS at UVA (Dec 2026), machine learning engineer intern at Expedia Group this summer.
 I work on recommender systems and the data pipelines behind them, mostly for things I
 actually want to use.
 
