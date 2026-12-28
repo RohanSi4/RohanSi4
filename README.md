@@ -1,7 +1,8 @@
 # hey, i'm rohan
 
-CS at UVA (Dec 2026), machine learning engineer intern at Expedia Group this summer.
-I work on recommender systems and the data pipelines behind them, mostly for things I
+Software engineer at [Hardshell](https://hardshell.ai), working on AI security. CS at UVA
+(Dec 2026), and a machine learning engineer intern at Expedia Group last summer. On my own
+I build recommender systems and the data pipelines behind them, mostly for things I
 actually want to use.
 
 **right now**
@@ -10,7 +11,7 @@ actually want to use.
   an LLM writes my training plans and is not allowed to compute anything. A TypeScript
   pipeline decodes Garmin FIT binaries, CRC-validates them, and owns every number, with
   243 tests across 32 suites that fail the build when the model and the pipeline
-  disagree. Richmond, November 2026.
+  disagree.
 - I wrote about how it works:
   [my marathon coach is a chat window](https://rohansingh04.com/notes/llm-marathon-coach)
 
