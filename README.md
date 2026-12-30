@@ -7,7 +7,7 @@ actually want to use.
 
 **right now**
 
-- building [Marathon Prep Bot](https://rohansingh04.com/projects/marathon-prep-bot):
+- building [Triathlon Prep Bot](https://rohansingh04.com/projects/triathlon-prep-bot):
   an LLM writes my training plans and is not allowed to compute anything. A TypeScript
   pipeline decodes Garmin FIT binaries, CRC-validates them, and owns every number, with
   243 tests across 32 suites that fail the build when the model and the pipeline
